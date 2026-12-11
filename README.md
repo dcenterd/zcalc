@@ -114,35 +114,6 @@ linked downstream tabs update in turn. A strip above the results shows "Updating
 short progress line), then "✔ Calculated at hh:mm:ss" with the warning count, or the input
 error in red. Untick "Live calculation" in the header to calculate only on Calculate / Enter.
 
-## Racks tab — rack capacity and PDU failover
-
-Enter each rack (name, power capacity kW, rack U, PDUs per feed, A+B dual feed, PDU type,
-voltage, breaker/plug rating, outlet banks per PDU and bank breaker rating; IEC defaults: 1-phase
-32 A with 2 × 16 A banks, 3-phase 16 A with 3 × 16 A banks; 0 banks = not checked) and the equipment in it (name, type, quantity, W each, U each).
-Settings for all racks: power basis (typical/measured or nameplate × expected draw %), power
-factor, PDU max continuous loading (80 %), near-limit threshold (80 %) and 3-phase imbalance
-allowance. Per rack the tab works out the IT load vs capacity, U used, the current per PDU in
-normal operation (A and B share the load) and on loss of one feed (the survivor carries it all),
-the maximum normal current per PDU so the survivor stays within its limit (I_max / 2), the current
-per outlet bank (230 V banks on a 400 V PDU, 208 V on a 208 V PDU), and the maximum rack kW one
-feed can carry (the lower of the PDU and bank limits). Options: a short PDU failover explanation
-and a per-PDU table showing each equipment line's 50 % share on PDU A and PDU B. Status, worst wins: ✖ Oversized (load ≥ 100 % of capacity or
-more U than the rack has), ✖ PDU overload (failover current above the PDU or bank limit), ⚠ Near limit
-(load or PDU current at or above the threshold), ✔ OK. Racks show as coloured chips and in a
-rack chart. "Use in IT Load tab" copies the rack count and average rack load there (IT Load's
-diversity and growth then apply on top, so it is not linked automatically). Rack lists save to and
-open from JSON.
-
-## Rack layout and white-space area (IT Load tab)
-
-With "Area method: From rack layout" the hall is laid out in hot-aisle / cold-aisle rows from
-rack width and depth, racks per row, cold and hot aisle widths, end-of-row aisles, wall
-clearance and a support-equipment allowance (CRAH, PDU/RPP). Outputs: rows, hall length ×
-width, white-space area, area per rack, power density, and floor loading (under the rack,
-averaged over the rows, per caster) checked against TIA-942 (7.2 kPa minimum, 12 kPa
-recommended). A plan of the hall and an area-by-use chart are drawn. The area feeds the
-Cooling and Lighting tabs. "Fixed area per rack" keeps the simple racks × m² method.
-
 ## Charts
 
 Every tab shows charts between the summary card and the full calculation (hover a chart for
