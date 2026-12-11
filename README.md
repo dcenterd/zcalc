@@ -5,9 +5,13 @@ electrical, mechanical and earthing design. Every result shows its
 calculation base: the formula, the numbers substituted into it, the result,
 and the checks against the relevant code.
 
-> **Beta (v0.9).** This is a preliminary design tool, not a substitute for a qualified engineer.
-> Check every result against the applicable codes, local regulations and manufacturer data
-> before you rely on it. See [Disclaimer](#disclaimer).
+> 🧪 **This is a beta version (v0.9).** If you find a bug, a result you disagree with, or
+> anything unclear, I'd be happy to get your feedback. Please
+> [open an issue](../../issues/new?template=bug_report.yml). Every report helps.
+>
+> ZCALC is a preliminary design tool, not a substitute for a qualified engineer. Check every
+> result against the applicable codes, local regulations and manufacturer data before you rely
+> on it. See [Disclaimer](#disclaimer).
 
 ## Screenshots
 
