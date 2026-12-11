@@ -9,6 +9,31 @@ and the checks against the relevant code.
 > Check every result against the applicable codes, local regulations and manufacturer data
 > before you rely on it. See [Disclaimer](#disclaimer).
 
+## Screenshots
+
+**Racks & PDU failover**: why an 11 kW rack with 6 × 1600 W servers is overloaded on A+B 3-phase 16 A PDUs
+![Racks tab](docs/screenshots/racks.png)
+
+**Battery autonomy**: 2 cabinets × 16 × 32 V 67 Ah Li-ion modules at 355 kW, new and end of life
+![Battery tab](docs/screenshots/battery.png)
+
+<details>
+<summary>More: Capacity, UPS, Cable, RH / dew point</summary>
+
+**Capacity**: the whole chain from transformer to cooling, with the limiting component
+![Capacity tab](docs/screenshots/capacity.png)
+
+**UPS sizing**
+![UPS tab](docs/screenshots/ups.png)
+
+**Cable & breaker**
+![Cable tab](docs/screenshots/cable.png)
+
+**RH / dew point with ASHRAE envelope**
+![RH / Dew point tab](docs/screenshots/rh-dewpoint.png)
+
+</details>
+
 ## Download (Windows)
 
 Download **ZCALC.exe** from the [latest release](../../releases/latest) and double-click it. You

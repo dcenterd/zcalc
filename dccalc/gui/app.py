@@ -263,11 +263,13 @@ class SummaryCard(tk.Frame):
             cell = tk.Frame(self.grid_f, background=C["panel"])
             cell.grid(row=i // cols, column=i % cols, sticky="nw", padx=(0, 18), pady=(0, 8))
             tk.Label(cell, text=label, font=FONTS["small"], foreground=C["muted"],
-                     background=C["panel"], anchor="w", wraplength=150, justify="left").pack(anchor="w")
+                     background=C["panel"], anchor="w", wraplength=130, justify="left").pack(anchor="w")
             row = tk.Frame(cell, background=C["panel"])
             row.pack(anchor="w")
-            tk.Label(row, text=fmt(value), font=FONTS["kpi"], foreground=C["text"],
-                     background=C["panel"]).pack(side="left")
+            text = fmt(value)
+            # long values ("58.66 / 46.93", part names) in a smaller font so the unit still fits
+            tk.Label(row, text=text, font=FONTS["kpi"] if len(text) <= 9 else FONTS["h1"],
+                     foreground=C["text"], background=C["panel"]).pack(side="left")
             if unit:
                 tk.Label(row, text=" " + unit, font=FONTS["ui"], foreground=C["muted"],
                          background=C["panel"]).pack(side="left", anchor="s", pady=(0, 3))
@@ -683,6 +685,9 @@ class ResultPanes(ttk.PanedWindow):
         self.add(self.chart_pane, weight=0)
         self.add(self.calc, weight=1)
         self.chart_height = chart_height
+        # set now, not in fit(): charts drawn before the first fit must already put their
+        # ◀ ▶ page buttons in the CHARTS heading row instead of over a chart title
+        self.charts.paned, self.charts.pane, self.charts.before = self, self.chart_pane, self.calc
         self.user_sized = False  # once a handle is dragged, keep the user's layout
         self.bind("<ButtonRelease-1>", lambda e: setattr(self, "user_sized", True), add="+")
         self.bind("<Configure>", lambda e: self.after_idle(self.fit), add="+")
