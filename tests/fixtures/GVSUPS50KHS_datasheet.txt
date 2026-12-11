@@ -1,0 +1,336 @@
+Product data sheet
+Specifications
+
+
+
+
+                                                  Galaxy VS UPS 50kW 400V for
+                                                  External Batteries, Start-up 5x8
+                                                  GVSUPS50KHS
+
+
+
+
+Overview
+Presentation                              Highly efficient, easy-to-deploy 50kW, 400V 3-phase uninterruptible power supply
+                                          (UPS) that brings best-in-class power protection to edge, small and medium data
+                                          centers, as well as to critical infrastructure in commercial and industrial applications.
+                                          Compact design, high-density technology and modular architecture keep total cost of
+                                          ownership low and operational efficiency at the highest levels. Galaxy VS reduces
+                                          your energy losses by up to 66% with eConversion mode – reaching up to 99%
+
+
+
+
+                                                                                                                                          Disclaimer: This documentation is not intended as a substitute for and is not to be used for determining suitability or reliability of these products for specific user applications
+                                          efficiency levels and delivering more energy savings than even our industry-leading
+                                          97% efficiency in double conversion mode. The UPS is EcoStruxure connected to
+                                          give you peace of mind with cloud-based remote monitoring and management via
+                                          your smartphone. Includes 5x8 start-up service.
+
+
+
+Main
+Main input voltage                        400 V AC 3 phase
+                                          380 V AC 3 phase
+                                          415 V AC 3 phase
+
+Other input voltage                       380 V
+                                          415 V
+
+Maximum input current                     91 A
+
+Max short time withstand current          65 kA
+
+Input harmonic distortion                 Less than 3% for full load
+
+Load power factor                         From 0.7 leading to 0.7 lagging without any derating
+
+Cos phi                                   0.99
+
+Efficiency at full load                   340...460 V 400 V
+
+Input connection                          1 Hard Wire 4-wire (3PH + G)
+                                          1 Hard Wire 5-wire (3PH + N + G)
+
+Input frequency                           40 - 70 Hz
+
+Output voltage                            400 V AC 3 phase
+                                          380 V AC 3 phase
+                                          415 V AC 3 phase
+
+Other output voltage                      380 V
+                                          415 V
+
+Rated power in W                          50 kW
+
+Rated power in VA                         50 kVA
+
+Output connection                         Hard Wire 5-wire (3PH + N + G) for 1 zone(s)
+
+Bypass type                               Built-in Static Bypass
+
+Crest factor                              2.5
+
+Harmonic distortion                       Less than 3%
+
+Maximum configurable power in             50 kVA
+VA
+Maximum configurable power in             50 kW
+W
+
+
+
+  Price is “List Price” and may be subject to a trade discount – check with your local distributor or retailer for actual price.
+
+
+
+
+  Dec 9, 2026                                                                                                                         1
+Output harmonic distortion    < 1% linear load and < 3% non-linear load
+
+Output overload operation     10 minutes @ 125% and 60 seconds @ 150%
+
+Output voltage tolerance      +/-1% after 50ms
+
+Waveform type                 Sine wave
+
+Output frequency              50 Hz sync to mains
+                              60 Hz sync to mains
+                              60 Hz +/- 0.1 % for 60 Hz nominal not synced
+                              50 Hz +/- 0.1 % for 50 Hz nominal not synced
+
+
+
+Complementary
+Max current discharge         136 A
+
+Battery type                  Lead-acid external sold separately
+                              Li-Ion (Lithium Ion) external sold separately
+
+Control panel                 Touch Screen LCD User Interface
+
+Free slot                     1
+
+UPS connectivity              Embedded network management card 4
+
+Color                         White
+
+Height                        58.5 in (148.5 cm)
+
+Width                         20.5 in (52.1 cm)
+
+Depth                         33.3 in (84.7 cm)
+
+Product weight                454.2 lb(US) (206 kg)
+
+USB compatible                No
+
+Provided equipment            Dust filter
+                              Installation guide
+                              Integrated network management
+                              Power modules ship installed
+                              Start-Up Service
+                              Top and bottom cable entry
+
+Bypass voltage tolerance      +/- 10 %
+
+Max bypass input current      80 A
+
+Redundant                     No
+
+Range of product              Galaxy VS
+
+Product or component type     Uninterruptible power supply (UPS)
+
+
+
+Environment
+Standard                      CSA C22.2 No 107.3
+                              EN/IEC 62040-1
+                              EN/IEC 62040-2
+                              EN/IEC 62040-3
+                              FCC Part 15 class A
+                              IEC 60721-4-2 Level 2M2
+                              UL 1778 5th edition
+
+Ambient air temperature for   32…104 °F (0…40 °C)
+operation
+Ambient air temperature for   -13…131 °F (-25…55 °C)
+storage
+Storage altitude              0…50000 ft (0…15240 m)
+
+IP protection                 IP21
+
+Relative humidity             0…95 % non-condensing
+
+Storage relative humidity     10…80 % non-condensing
+
+
+
+
+     2                                                                        Dec 9, 2026
+Acoustic level              65 dBA
+
+Heat dissipation            4915.1 Btu/h
+
+Operating altitude          0...3281 ft
+
+
+
+Batteries & Runtime
+Battery type                External battery system
+                            Li-Ion (Lithium Ion)
+                            VRLA
+
+Battery voltage             480-576VDC
+
+Extendable runtime          0
+
+Included battery module     0
+
+Empty battery slot          0
+
+Discharge battery voltage   384 V DC
+
+
+
+Ordering and shipping details
+GTIN                        731304342786
+
+
+
+Packing Units
+Unit Type of Package 1      PCE
+
+Nbr. of units in pkg.       1
+
+Package 1 Height            66.1 in (168 cm)
+
+Package 1 Width             39.0 in (99 cm)
+
+Package 1 Length            25.2 in (64 cm)
+
+Package weight(Lbs)         518.09 lb(US) (235 kg)
+
+
+
+Contractual warranty
+Warranty (in months)        12
+
+
+
+
+  Dec 9, 2026                                         3
+          Environmental Data
+
+Schneider Electric aims to achieve Net Zero status by 2050 through supply chain partnerships, lower impact materials, and circularity via
+our ongoing “Use Better, Use Longer, Use Again” campaign to extend product lifetimes and recyclability.
+
+
+Environmental Data explained
+
+How we assess product sustainability
+
+More information about methodology
+
+
+      Environmental footprint
+
+         Total lifecycle Carbon footprint                           46 419 kg CO2 eq.
+
+
+         Carbon footprint of the manufacturing phase [A1 to A3]     3 837 kg CO2 eq.
+
+
+         Carbon footprint of the distribution phase [A4]            109 kg CO2 eq.
+
+
+         Carbon footprint of the installation phase [A5]            39 kg CO2 eq.
+
+
+         Carbon footprint of the use phase [B2, B3, B4, B6]         41 858 kg CO2 eq.
+
+
+         Carbon footprint of the end-of-life phase [C1 to C4]       577 kg CO2 eq.
+
+
+         Environmental Disclosure                                   Product Environmental Profile
+
+
+
+  Use Better
+
+
+      Materials and Substances
+
+         Packaging made with recycled cardboard                     Yes
+
+
+         Packaging without single use plastic                       No
+
+
+         SCIP Number                                                7547f066-9302-46d9-96e9-461928dd6901
+
+
+         EU RoHS Directive                                          Compliant By Exemption​
+
+
+                                                                    Reference contains Substances of Very High Concern
+         REACh Regulation
+                                                                    above the threshold
+
+
+                                                                    WARNING: This product can expose you to chemicals
+                                                                    including: Nickel (Metallic), which is known to the State of
+         California proposition 65                                  California to cause cancer and/or birth defects or other
+                                                                    reproductive harm. For more information go to
+                                                                    www.P65Warnings.ca.gov.
+
+
+      Energy efficiency
+
+         Optimized Energy Efficiency                                Energy efficient product
+
+
+
+  Use Again
+
+
+      Refurbish and recycle
+
+         Recyclability potential, in %                              73
+
+
+         Circularity Profile                                        End of Life Information
+
+
+         Take-back                                                  No
+
+
+                                                                          The product must be disposed on European Union markets
+         WEEE Label                                                       following specific waste collection and never end up in
+                                                                          rubbish bins.
+
+
+
+
+     4                                                                                                                             Dec 9, 2026
+Product data sheet                    GVSUPS50KHS
+
+
+Image of product / Alternate images
+
+Alternative
+
+
+
+
+ Dec 9, 2026                                        5
+Product data sheet   GVSUPS50KHS
+
+
+
+
+ 6                                 Dec 9, 2026
+

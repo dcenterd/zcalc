@@ -1,0 +1,251 @@
+Product data sheet
+Specifications
+
+
+
+
+                                                              APC Symmetra LX Battery Module
+                                                              SYBT5
+
+
+
+                                                              Product availability: Non-Stock - Not normally stocked in
+                                                              distribution facility
+
+
+
+
+Main
+Product or Component Type                Battery module
+
+Number of rack unit                      0U
+
+Number of cables                         1.0
+
+
+
+
+                                                                                                                                      Disclaimer: This documentation is not intended as a substitute for and is not to be used for determining suitability or reliability of these products for specific user applications
+Battery Type                             Lead-Acid battery
+
+Provided Equipment                       Installation guide
+
+Range of Product                         Symmetra Battery Systems
+
+
+
+Batteries & Runtime
+Battery Placement                        Internal Battery
+
+Battery blocks per string                10
+
+Battery Slots Empty                      0
+
+Included Battery Modules                 0
+
+Device mounting                          Enclosed battery cartridge
+
+Battery Voltage                          120 V
+
+RBC Quantity                             1
+
+
+
+Physical
+Height                                   5.5 in (140 mm)
+
+Width                                    8.3 in (210 mm)
+
+Depth                                    21.5 in (546 mm)
+
+Net Weight                               64.2 lb(US) (29.1 kg)
+
+Mounting Mode                            Not rack-mountable
+
+USB compatible                           No
+
+
+
+Conformance
+Standards                                UL 1778
+
+Product Certifications                   CSA
+
+
+
+Environmental
+Ambient air temperature for              32…104 °F (0…40 °C)
+operation
+Operating altitude                       0...10000 ft
+
+Relative Humidity                        0…95 %
+
+
+
+
+ Price is “List Price” and may be subject to a trade discount – check with your local distributor or retailer for actual price.
+
+
+
+
+  Dec 9, 2026                                                                                                                     1
+Ambient Air Temperature for    5…113 °F (-15…45 °C)
+Storage
+Storage altitude               0…15000 ft (0…4572 m)
+
+Storage Relative Humidity      0…95 %
+
+
+
+Ordering and shipping details
+Category                       11309 - APC RESALE PRODUCTS
+
+GTIN                           731304218869
+
+Returnability                  No
+
+Country of origin              PH
+
+
+
+Packing Units
+Unit Type of Package 1         PCE
+
+Nbr. of units in pkg.          1
+
+Package 1 Height               10.630 in (27.000 cm)
+
+Package 1 Width                11.417 in (29.000 cm)
+
+Package 1 Length               29.921 in (76.000 cm)
+
+Package weight(Lbs)            67.241 lb(US) (30.500 kg)
+
+Unit Type of Package 2         P12
+
+Number of Units in Package 2   8
+
+Package 2 Height               29.528 in (75.000 cm)
+
+Package 2 Width                31.496 in (80.000 cm)
+
+Package 2 Length               47.244 in (120.000 cm)
+
+Package 2 Weight               564.384 lb(US) (256.000 kg)
+
+
+
+Contractual warranty
+Warranty (in months)           24
+
+
+
+
+     2                                                       Dec 9, 2026
+       Environmental Data
+
+Schneider Electric aims to achieve Net Zero status by 2050 through supply chain partnerships, lower impact materials, and circularity via
+our ongoing “Use Better, Use Longer, Use Again” campaign to extend product lifetimes and recyclability.
+
+
+Environmental Data explained
+
+How we assess product sustainability
+
+More information about methodology
+
+
+      Environmental footprint
+
+      Total lifecycle Carbon footprint                              188 kg CO2 eq.
+
+
+      Carbon footprint of the manufacturing phase [A1 to A3]        95 kg CO2 eq.
+
+
+      Carbon footprint of the distribution phase [A4]               7 kg CO2 eq.
+
+
+      Carbon footprint of the installation phase [A5]               0.1 kg CO2 eq.
+
+
+      Carbon footprint of the use phase [B2, B3, B4, B6]            0.9 kg CO2 eq.
+
+
+      Carbon footprint of the end-of-life phase [C1 to C4]          86 kg CO2 eq.
+
+
+      Environmental Disclosure                                      Product Environmental Profile
+
+
+
+  Use Better
+
+
+      Materials and Substances
+
+      Average percentage of recycled plastic content                15 %
+
+
+      Packaging made with recycled cardboard                        Yes
+
+
+      Packaging without single use plastic                          No
+
+
+      EU RoHS Directive                                             Compliant​
+
+
+                                                                    Reference contains Substances of Very High Concern
+      REACh Regulation
+                                                                    above the threshold
+
+
+                                                                    WARNING: This product can expose you to chemicals
+                                                                    including: Lead and lead compounds, which is known to the
+      California proposition 65                                     State of California to cause cancer and birth defects or
+                                                                    other reproductive harm. For more information go to
+                                                                    www.P65Warnings.ca.gov
+
+
+
+  Use Again
+
+
+      Refurbish and recycle
+
+      Recyclability potential, in %                                 85
+
+
+      Circularity Profile                                           End of Life Information
+
+
+      Take-back                                                     Yes
+
+
+                                                                          The product must be disposed on European Union markets
+      WEEE Label                                                          following specific waste collection and never end up in
+                                                                          rubbish bins.
+
+
+
+
+  Dec 9, 2026                                                                                                                         3
+Product data sheet                    SYBT5
+
+
+Image of product / Alternate images
+
+Alternative
+
+
+
+
+   4                                          Dec 9, 2026
+Product data sheet   SYBT5
+
+
+
+
+Dec 9, 2026                  5
+

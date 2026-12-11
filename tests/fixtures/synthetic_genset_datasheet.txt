@@ -1,0 +1,12 @@
+SYNTHETIC TEST DATASHEET - not real manufacturer data. Exercises the generator parser.
+
+Diesel Generator Set
+XG1250
+
+Ratings
+Standby rating                    1375 kVA / 1100 kWe
+Prime rating                      1250 kVA / 1000 kWe
+Power factor                      0.8
+Voltage                           400 V
+Frequency                         50 Hz
+Fuel consumption at 100% load     265 L/h

@@ -1,0 +1,288 @@
+Product data sheet
+Specifications
+
+
+
+
+                                                   Symmetra PX 100kW Scalable to
+                                                   100kW, 208V with Startup
+                                                   SY100K100F
+
+
+
+
+Overview
+Presentation                              A modular, high-efficiency 3-phase UPS that is scalable up to 100kW. Suitable for
+                                          use in small to medium data centers and high density zones.
+
+
+
+Main
+
+
+
+
+                                                                                                                                       Disclaimer: This documentation is not intended as a substitute for and is not to be used for determining suitability or reliability of these products for specific user applications
+Main input voltage                        208 V AC 3 phase
+
+Maximum input current                     332 A
+
+Input harmonic distortion                 Less than 5% for full load
+
+Load power factor                         0.5 leading to 0.5 lagging
+
+Cos phi                                   0.99
+
+Efficiency at full load                   177...239 V 208 V
+
+Input frequency                           40 - 70 Hz
+
+Output voltage                            208 V AC 3 phase
+
+Rated power in W                          100000 W
+
+Rated power in VA                         100000 VA
+
+Output connection                         Hard Wire 5-wire (3PH + N + G) for 1 zone(s)
+
+Bypass type                               Built-in Static Bypass
+
+Harmonic distortion                       Less than 2%
+
+Maximum configurable power in             100000 VA
+VA
+Maximum configurable power in             100000 W
+W
+Output harmonic distortion                < 2% for 0 to 100% linear load and < 6% for full non-linear load
+
+Output voltage tolerance                  +/-1% static and +/- 5% at 100% load step
+
+Transfer time                             2ms typical
+
+UPS topology                              Double Conversion Online
+
+Waveform type                             Sine wave
+
+Efficiency                                94.7 % in battery operation)
+
+Output frequency                          57...63 Hz for 60 Hz nominal sync to mains
+                                          60 Hz +/- 0.1 % for 60 Hz nominal not synced
+                                          50 Hz +/- 0.1 % for 50 Hz nominal not synced
+
+
+
+Graphs
+Runtime                                   View Runtime Graph action_new_window
+
+Efficiency                                View Efficiency Graph action_new_window
+
+
+
+
+  Price is “List Price” and may be subject to a trade discount – check with your local distributor or retailer for actual price.
+
+
+
+
+  Dec 9, 2026                                                                                                                      1
+Complementary
+Maximum short-circuit current   30 kA
+
+Max current discharge           351 A
+
+Battery type                    Lead-acid internal included
+
+Control panel                   Multi-function LCD status and control console
+
+Free slot                       2
+
+Preinstalled device             Network management card with CAN
+
+UPS connectivity                Pre-installed network management card 3
+
+Color                           Black
+
+Height                          79.2 in (201.1 cm)
+
+Width                           47.2 in (120 cm)
+
+Depth                           42.1 in (107 cm)
+
+Product weight                  4232.9 lb(US) (1920 kg)
+
+USB compatible                  No
+
+Provided equipment              Installation guide
+                                Network Management Card
+                                Start-Up Service
+                                User Manual
+
+Number of power module filled   10
+slots
+Number of power module free     0
+slots
+Redundant                       Yes
+
+
+
+Environment
+Standard                        CSA C22.2 No.107.3-05
+                                FCC Part 15 class A
+                                ISO 14001
+                                ISO 9001
+                                UL 1778
+
+Ambient air temperature for     32…104 °F (0…40 °C)
+operation
+Ambient air temperature for     5…104 °F (-15…40 °C)
+storage
+Storage altitude                0…50000 ft (0…15240 m)
+
+Relative humidity               0…95 %
+
+Storage relative humidity       0…95 %
+
+NEMA degree of protection       NEMA 1
+
+Acoustic level                  67 dBA
+
+Operating altitude              0...3333 ft
+
+
+
+Batteries & Runtime
+Battery type                    VRLA
+
+Battery voltage                 +/-192 V (split battery referenced to neutral)
+
+Extendable runtime              0
+
+Included battery module         9
+
+Empty battery slot              0
+
+Typical recharge time           2h
+
+
+
+
+     2                                                                           Dec 9, 2026
+Battery design life         5…8 year(s)
+
+Discharge battery voltage   +/-154 V
+
+Battery charging power      15475 W rated
+
+
+
+Ordering and shipping details
+GTIN                        731304282570
+
+
+
+Packing Units
+Unit Type of Package 1      PCE
+
+Nbr. of units in pkg.       1
+
+Package 1 Height            84.3 in (214 cm)
+
+Package 1 Width             47.6 in (121 cm)
+
+Package 1 Length            66.8 in (169.6 cm)
+
+Package weight(Lbs)         4655.77 lb(US) (2111.82 kg)
+
+
+
+Contractual warranty
+Warranty (in months)        12
+
+
+
+
+  Dec 9, 2026                                             3
+         Environmental Data
+
+Schneider Electric aims to achieve Net Zero status by 2050 through supply chain partnerships, lower impact materials, and circularity via
+our ongoing “Use Better, Use Longer, Use Again” campaign to extend product lifetimes and recyclability.
+
+
+Environmental Data explained
+
+How we assess product sustainability
+
+More information about methodology
+
+
+
+  Use Better
+
+
+      Materials and Substances
+
+         Packaging made with recycled cardboard                     Yes
+
+
+         Packaging without single use plastic                       No
+
+
+         EU RoHS Directive                                          Compliant By Exemption​
+
+
+                                                                    Reference contains Substances of Very High Concern
+         REACh Regulation
+                                                                    above the threshold
+
+
+                                                                    WARNING: This product can expose you to chemicals
+                                                                    including: Lead and lead compounds, which is known to the
+         California proposition 65                                  State of California to cause cancer and birth defects or
+                                                                    other reproductive harm. For more information go to
+                                                                    www.P65Warnings.ca.gov
+
+
+      Energy efficiency
+
+         Optimized Energy Efficiency                                Energy efficient product
+
+
+
+  Use Again
+
+
+      Refurbish and recycle
+
+         Removable battery                                          Yes
+
+
+         Take-back                                                  No
+
+
+
+
+     4                                                                                                                     Dec 9, 2026
+Product data sheet                    SY100K100F
+
+
+Image of product / Alternate images
+
+Alternative
+
+
+
+
+ Dec 9, 2026                                       5
+Product data sheet   SY100K100F
+
+
+
+
+ 6                                Dec 9, 2026
+Product data sheet   SY100K100F
+
+
+
+
+Dec 9, 2026                       7
+

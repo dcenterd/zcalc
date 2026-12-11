@@ -1,0 +1,5 @@
+SYNTHETIC TEST DATASHEET - not real manufacturer data. Standby rating only.
+Standby power                     2000 kWe
+Rated power factor                0.8
+Voltage                           480 V
+Fuel consumption                  140 gal/h

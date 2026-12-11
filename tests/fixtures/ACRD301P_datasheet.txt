@@ -1,0 +1,180 @@
+Product data sheet
+Specifications
+
+
+
+
+                                                               Uniflair InRow Direct Expansion
+                                                               300mm 30kW
+                                                               ACRD301P
+
+
+
+                                                               notification_critical_stroke To be discontinued on: Dec 31, 2026
+                                                               notification_critical_stroke To be end-of-service on: Dec 31, 2036
+    notification_critical_stroke To be discontinued            Product availability: Non-Stock - Not normally stocked in
+                                                               distribution facility
+
+
+Main
+Air flow                                              3400 ft³/min (1604.6 l/s)
+
+
+
+
+                                                                                                                                        Disclaimer: This documentation is not intended as a substitute for and is not to be used for determining suitability or reliability of these products for specific user applications
+General
+Air Discharge Patterns                                Horizontal
+
+Compressor Type                                       Scroll
+
+
+
+Physical
+Net Weight                                            352.70 lb(US) (159.98 kg)
+
+Height                                                78.4 in (199.1 cm)
+
+Width                                                 11.8 in (30 cm)
+
+Depth                                                 43.1 in (109.5 cm)
+
+
+
+Input
+Input power                                           850 W
+
+
+
+Environmental
+Ambient air temperature for                           -13…115 °F (-25…46 °C)
+operation
+Operating altitude                                    0...10000 ft
+
+Acoustic level                                        77.1 dBA
+
+
+
+Communications & Management
+Control panel                                         Multi-function LCD status and control console
+
+
+
+Ordering and shipping details
+GTIN                                                  731304410171
+
+
+
+Packing Units
+Unit Type of Package 1                                PCE
+
+Nbr. of units in pkg.                                 1
+
+Package 1 Height                                      85.0 in (215.9 cm)
+
+Package 1 Width                                       45.0 in (114.3 cm)
+
+Package 1 Length                                      26.00 in (66.04 cm)
+
+
+ Price is “List Price” and may be subject to a trade discount – check with your local distributor or retailer for actual price.
+
+
+
+
+  Dec 10, 2026                                                                                                                      1
+Package weight(Lbs)    467.25 lb(US) (211.94 kg)
+
+
+
+Contractual warranty
+Warranty (in months)   12
+
+
+
+
+    2                                              Dec 10, 2026
+       Environmental Data
+
+Schneider Electric aims to achieve Net Zero status by 2050 through supply chain partnerships, lower impact materials, and circularity via
+our ongoing “Use Better, Use Longer, Use Again” campaign to extend product lifetimes and recyclability.
+
+
+Environmental Data explained
+
+How we assess product sustainability
+
+More information about methodology
+
+
+      Environmental footprint
+
+      Total lifecycle Carbon footprint                              6 kg CO2 eq.
+
+
+      Carbon footprint of the manufacturing phase [A1 to A3]        32 kg CO2 eq.
+
+
+      Carbon footprint of the distribution phase [A4]               0 kg CO2 eq.
+
+
+      Carbon footprint of the installation phase [A5]               0 kg CO2 eq.
+
+
+      Carbon footprint of the use phase [B2, B3, B4, B6]            33 839 kg CO2 eq.
+
+
+      Carbon footprint of the end-of-life phase [C1 to C4]          34 300 kg CO2 eq.
+
+
+      Environmental Disclosure                                      Product Environmental Profile
+
+
+
+  Use Better
+
+
+      Materials and Substances
+
+      Packaging made with recycled cardboard                        No
+
+
+      Packaging without single use plastic                          No
+
+
+      SCIP Number                                                   F4c2965e-f80d-4830-8cd4-be926afb0f45
+
+
+      EU RoHS Directive                                             Compliant By Exemption​
+
+
+                                                                    Reference contains Substances of Very High Concern
+      REACh Regulation
+                                                                    above the threshold
+
+
+                                                                    WARNING: This product can expose you to chemicals
+                                                                    including: Nickel (Metallic), which is known to the State of
+      California proposition 65                                     California to cause cancer and/or birth defects or other
+                                                                    reproductive harm. For more information go to
+                                                                    www.P65Warnings.ca.gov.
+
+
+
+  Use Again
+
+
+      Refurbish and recycle
+
+      Take-back                                                     No
+
+
+                                                                         The product must be disposed on European Union markets
+      WEEE Label                                                         following specific waste collection and never end up in
+                                                                         rubbish bins.
+
+
+
+
+  Dec 10, 2026                                                                                                                        3
+

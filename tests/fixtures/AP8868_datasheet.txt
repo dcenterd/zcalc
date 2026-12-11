@@ -1,0 +1,253 @@
+Product data sheet
+Specifications
+
+
+
+
+                                                             APC NetShelter Metered Rack
+                                                             PDU, 2G, 0U, 10.0kW, 208V, 36
+                                                             C13 and 6 C19 outlets
+                                                             AP8868
+
+
+
+
+Main
+Product or Component Type                PDU
+
+Main Input Voltage                       208 V 3 phase
+
+Input current limits                     35 A
+
+
+
+
+                                                                                                                                      Disclaimer: This documentation is not intended as a substitute for and is not to be used for determining suitability or reliability of these products for specific user applications
+Input Frequency                          50/60 Hz
+
+Main Output Voltage                      208 V
+
+Number of power socket outlets           36 IEC 60320 C13
+                                         6 IEC 60320 C19
+
+Load Capacity                            10000 VA
+
+Max current draw                         35 A
+
+Max line current                         35 A
+
+PDU Type                                 Metered
+
+Protection Type                          Circuit breaker
+
+Number of rack unit                      0U
+
+Number of cables                         1
+
+Cable length                             5.97 ft (1.82 m)
+
+Provided Equipment                       Installation guide
+                                         Rack Mounting brackets
+                                         Serial configuration cable
+                                         Safety guide
+
+
+
+Complementary
+Mounting Location                        Side
+
+Mounting Mode                            Rack-mounted
+
+Mounting position                        Vertical
+
+Height                                   72.008 in (1829 mm)
+
+Width                                    2.2 in (56 mm)
+
+Depth                                    2.008 in (51 mm)
+
+Net Weight                               18.78 lb(US) (8.52 kg)
+
+
+
+Environmental
+Product Certifications                   cUL Listed
+                                         UL Listed
+                                         VCCI Class A
+
+
+
+
+ Price is “List Price” and may be subject to a trade discount – check with your local distributor or retailer for actual price.
+
+
+
+
+  Dec 10, 2026                                                                                                                    1
+Standards                     EN 55022 Class A
+                              EN 55024
+                              EN 61000-3-2
+                              EN 61000-3-3
+                              FCC Part 15 class A
+                              ICES-003
+
+Relative Humidity             5…95 %
+
+Storage Relative Humidity     5…95 %
+
+Ambient Air Temperature for   -13…149 °F (-25…65 °C)
+Storage
+Storage altitude              0…50000 ft (0…15240 m)
+
+Operating altitude            0...10000 ft
+
+Ambient air temperature for   23…140 °F (-5…60 °C)
+operation
+
+
+
+Ordering and shipping details
+GTIN                          731304289920
+
+Country of origin             IN
+
+
+
+Packing Units
+Unit Type of Package 1        PCE
+
+Nbr. of units in pkg.         1
+
+Package 1 Height              80.7 in (205 cm)
+
+Package 1 Width               4.4 in (11.2 cm)
+
+Package 1 Length              6.7 in (17 cm)
+
+Package weight(Lbs)           25.04 lb(US) (11.36 kg)
+
+
+
+Contractual warranty
+Warranty (in months)          24
+
+
+
+
+     2                                                  Dec 10, 2026
+       Environmental Data
+
+Schneider Electric aims to achieve Net Zero status by 2050 through supply chain partnerships, lower impact materials, and circularity via
+our ongoing “Use Better, Use Longer, Use Again” campaign to extend product lifetimes and recyclability.
+
+
+Environmental Data explained
+
+How we assess product sustainability
+
+More information about methodology
+
+
+      Environmental footprint
+
+      Total lifecycle Carbon footprint                              1 773 kg CO2 eq.
+
+
+      Carbon footprint of the manufacturing phase [A1 to A3]        71 kg CO2 eq.
+
+
+      Carbon footprint of the distribution phase [A4]               0.9 kg CO2 eq.
+
+
+      Carbon footprint of the installation phase [A5]               0.2 kg CO2 eq.
+
+
+      Carbon footprint of the use phase [B2, B3, B4, B6]            1 698 kg CO2 eq.
+
+
+      Carbon footprint of the end-of-life phase [C1 to C4]          2 kg CO2 eq.
+
+
+      Environmental Disclosure                                      Product Environmental Profile
+
+
+
+  Use Better
+
+
+      Materials and Substances
+
+      Average percentage of recycled plastic content                15 %
+
+
+      Packaging made with recycled cardboard                        Yes
+
+
+      Packaging without single use plastic                          Yes
+
+
+      EU RoHS Directive                                             Compliant By Exemption​
+
+
+                                                                    Free of Substances of Very High Concern above the
+      REACh Regulation
+                                                                    threshold
+
+
+                                                                    WARNING: This product can expose you to chemicals
+                                                                    including: Nickel (Metallic), which is known to the State of
+      California proposition 65                                     California to cause cancer and/or birth defects or other
+                                                                    reproductive harm. For more information go to
+                                                                    www.P65Warnings.ca.gov.
+
+
+      Halogen content performance                                   Product contains halogen above thresholds
+
+
+
+  Use Again
+
+
+      Refurbish and recycle
+
+      Recyclability potential, in %                                 53
+
+
+      Removable battery                                             Yes
+
+
+      Take-back                                                     No
+
+
+                                                                          The product must be disposed on European Union markets
+      WEEE Label                                                          following specific waste collection and never end up in
+                                                                          rubbish bins.
+
+
+
+
+  Dec 10, 2026                                                                                                                        3
+Product data sheet                    AP8868
+
+
+Image of product / Alternate images
+
+Alternative
+
+
+
+
+   4                                           Dec 10, 2026
+Product data sheet   AP8868
+
+
+
+
+Dec 10, 2026                  5
+Product data sheet   AP8868
+
+
+
+
+ 6                            Dec 10, 2026
+
